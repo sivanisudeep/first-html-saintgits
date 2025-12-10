@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+root{
+    --color-primary:#F87B1B;
+    --color-text:#11224E;
+}
+body{
+    font-family: "Inter",sans-sarif;
+}
+h1{
+    margin-bottom:20px;
+}
+h2{
+    font-family: "Playwrite Norge",sans-sarif;
+}
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: crimson;
+}
+#main para{
+    line-height: 1.7;
+    font-size: 24px;
+}
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+img{
+    border-radius: 50%;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    list-style: none;
+}
+nav ul li{
+ 
+}
